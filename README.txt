@@ -1,24 +1,37 @@
-﻿# The Hidden Ones English Patch
+# The Hidden Ones — English Patch
 
-**Translator version:** 1.0.10  
-**Created by:** Raen
+**Translator Version:** `1.0.10` | **Author:** Raen
 
-## Package contents
+Unofficial English translation patch and patching utility for **The Hidden Ones** (Game ID: `2001933`). This repository/release provides the translation JSON mappings and Windows patcher executable only—base game files are not included.
 
-- `TheHiddenOnesEnglishTranslator.exe` — the patching application
-- `translations/translated_source.json` — English translations
-- `translations/translation_source.json` — source record mapping required by the patcher
+---
 
-## How to use
+## Package Contents
 
-1. Extract the entire package to your Windows PC where the game is installed.
-2. Close the game, then run `TheHiddenOnesEnglishTranslator.exe`.
-3. Select the game's installation folder if it was not detected automatically.
-4. The `translations` folder should be detected automatically. If it is not, browse to the `translations` folder inside the extracted package.
-5. Click **Apply English Patch** and wait for the progress bar to reach 100%.
+* `TheHiddenOnesEnglishTranslator.exe` — Windows patching utility with automatic backup and restore support
+* `translations/translated_source.json` — English translation strings
+* `translations/translation_source.json` — Source record mapping required by the patcher
 
-Use this package with the supported game (ID `2001933`) and a compatible game build. The patcher creates backups in `finalPatch/backups`; use **Restore Latest Backup** in the app to undo the latest patch.
+---
 
-> **Use at your own risk.** Back up your game files and save data before applying the patch. The creator is not responsible for issues, data loss, or damage resulting from use of this patch.
+## Installation & Usage
 
-This package contains translation data and the patcher only; it does not include game files.
+1. **Extract:** Unpack the full release archive to your Windows PC where the game is installed.
+2. **Exit Game:** Ensure *The Hidden Ones* is completely closed before patching.
+3. **Launch Patcher:** Run `TheHiddenOnesEnglishTranslator.exe`.
+4. **Verify Paths:**
+   * Select the game installation directory if it is not auto-detected.
+   * Confirm the `translations` folder is detected automatically, or manually select the `translations` folder inside the extracted package.
+5. **Patch:** Click **Apply English Patch** and wait until the progress bar reaches **100%**.
+
+### Reverting Changes
+The patcher saves backups under `finalPatch/backups`. To roll back the most recent patch, open the app and click **Restore Latest Backup**.
+
+---
+
+## Compatibility & Disclaimer
+
+* **Compatibility:** Built for game ID `2001933` on a compatible game build. Game updates may require an updated patch version.
+* **No Game Files Included:** Contains translation data and patching tools only.
+
+> **Disclaimer:** Use at your own risk. Always back up your game directory and save data prior to patching. The creator assumes no responsibility for game issues, corrupted files, data loss, or other damage resulting from using this patch.
