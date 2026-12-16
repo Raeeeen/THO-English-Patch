@@ -1,37 +1,36 @@
-# The Hidden Ones — English Patch
+The Hidden Ones — English Patch
+Translator Version: 1.0.10 | Author: Raen
 
-**Translator Version:** `1.0.10` | **Author:** Raen
+Unofficial English translation patch and patching utility for The Hidden Ones (Game ID: 2001933). This repository/release provides the translation JSON mappings and Windows patcher executable only—base game files are not included.
 
-Unofficial English translation patch and patching utility for **The Hidden Ones** (Game ID: `2001933`). This repository/release provides the translation JSON mappings and Windows patcher executable only—base game files are not included.
+Package Contents
+TheHiddenOnesEnglishTranslator.exe — Windows patching utility with automatic backup and restore support
 
----
+translations/translated_source.json — English translation strings
 
-## Package Contents
+translations/translation_source.json — Source record mapping required by the patcher
 
-* `TheHiddenOnesEnglishTranslator.exe` — Windows patching utility with automatic backup and restore support
-* `translations/translated_source.json` — English translation strings
-* `translations/translation_source.json` — Source record mapping required by the patcher
+Installation & Usage
+Extract: Unpack the full release archive to your Windows PC where the game is installed.
 
----
+Exit Game: Ensure The Hidden Ones is completely closed before patching.
 
-## Installation & Usage
+Launch Patcher: Run TheHiddenOnesEnglishTranslator.exe.
 
-1. **Extract:** Unpack the full release archive to your Windows PC where the game is installed.
-2. **Exit Game:** Ensure *The Hidden Ones* is completely closed before patching.
-3. **Launch Patcher:** Run `TheHiddenOnesEnglishTranslator.exe`.
-4. **Verify Paths:**
-   * Select the game installation directory if it is not auto-detected.
-   * Confirm the `translations` folder is detected automatically, or manually select the `translations` folder inside the extracted package.
-5. **Patch:** Click **Apply English Patch** and wait until the progress bar reaches **100%**.
+Verify Paths:
 
-### Reverting Changes
-The patcher saves backups under `finalPatch/backups`. To roll back the most recent patch, open the app and click **Restore Latest Backup**.
+Select the game installation directory if it is not auto-detected.
 
----
+Confirm the translations folder is detected automatically, or manually select the translations folder inside the extracted package.
 
-## Compatibility & Disclaimer
+Patch: Click Apply English Patch and wait until the progress bar reaches 100%.
 
-* **Compatibility:** Built for game ID `2001933` on a compatible game build. Game updates may require an updated patch version.
-* **No Game Files Included:** Contains translation data and patching tools only.
+Reverting Changes
+The patcher saves backups under finalPatch/backups. To roll back the most recent patch, open the app and click Restore Latest Backup.
 
-> **Disclaimer:** Use at your own risk. Always back up your game directory and save data prior to patching. The creator assumes no responsibility for game issues, corrupted files, data loss, or other damage resulting from using this patch.
+Compatibility & Disclaimer
+Compatibility: Built for game ID 2001933 on a compatible game build. Game updates may require an updated patch version.
+
+No Game Files Included: Contains translation data and patching tools only.
+
+Disclaimer: Use at your own risk. Always back up your game directory and save data prior to patching. The creator assumes no responsibility for game issues, corrupted files, data loss, or other damage resulting from using this patch.
