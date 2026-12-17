@@ -1,4 +1,4 @@
-# The Hidden Ones — English Patch
+﻿# The Hidden Ones — English Patch
 
 **Translator Version:** `1.0.11` | **Author:** Raen
 

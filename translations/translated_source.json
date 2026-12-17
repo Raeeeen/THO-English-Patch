@@ -94,7 +94,7 @@
     {
       "id": 18,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 19,
@@ -119,7 +119,7 @@
     {
       "id": 23,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 24,
@@ -10249,7 +10249,7 @@
     {
       "id": 2049,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 2050,
@@ -13984,7 +13984,7 @@
     {
       "id": 2796,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 2797,
@@ -29809,7 +29809,7 @@
     {
       "id": 5961,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 5962,
@@ -30169,7 +30169,7 @@
     {
       "id": 6033,
       "chinese": "广场",
-      "english": "square"
+      "english": "Square"
     },
     {
       "id": 6034,
@@ -30524,7 +30524,7 @@
     {
       "id": 6104,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 6105,
@@ -30789,7 +30789,7 @@
     {
       "id": 6157,
       "chinese": "广场",
-      "english": "square"
+      "english": "Square"
     },
     {
       "id": 6158,
@@ -30884,7 +30884,7 @@
     {
       "id": 6176,
       "chinese": "退出游戏",
-      "english": "Exit game"
+      "english": "Exit"
     },
     {
       "id": 6177,
@@ -31079,7 +31079,7 @@
     {
       "id": 6215,
       "chinese": "完成教学，送异人",
-      "english": "Complete the teaching and send the extraordinary person away."
+      "english": "Complete the teaching"
     },
     {
       "id": 6216,
@@ -35649,7 +35649,7 @@
     {
       "id": 7129,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 7130,
@@ -36699,7 +36699,7 @@
     {
       "id": 7339,
       "chinese": "巽字·风绳",
-      "english": "The character 巽 (xùn) and its wind rope"
+      "english": "Xun Sigil · Wind Binding Rope"
     },
     {
       "id": 7340,
@@ -37039,7 +37039,7 @@
     {
       "id": 7407,
       "chinese": "离字·遁地麒麟",
-      "english": "The character \"离\" (li) - the Earth-遁地麒麟 (a mythical creature)"
+      "english": "Li Character · Earth-Digging Qilin"
     },
     {
       "id": 7408,
@@ -40214,22 +40214,22 @@
     {
       "id": 8042,
       "chinese": "名片",
-      "english": "business card"
+      "english": "Card Title"
     },
     {
       "id": 8043,
       "chinese": "称号",
-      "english": "title"
+      "english": "Title"
     },
     {
       "id": 8044,
       "chinese": "系统音乐",
-      "english": "System music"
+      "english": "System Music"
     },
     {
       "id": 8045,
       "chinese": "战斗场景",
-      "english": "Battle scene"
+      "english": "Battle Scene"
     },
     {
       "id": 8046,
@@ -40239,7 +40239,7 @@
     {
       "id": 8047,
       "chinese": "异人装束",
-      "english": "Outfit of an Outcast"
+      "english": "Outfits"
     },
     {
       "id": 8048,
@@ -40249,12 +40249,12 @@
     {
       "id": 8049,
       "chinese": "胜利音乐",
-      "english": "Victory Music"
+      "english": "Music"
     },
     {
       "id": 8050,
       "chinese": "交互动作",
-      "english": "Interactive Actions"
+      "english": "Actions"
     },
     {
       "id": 8051,
@@ -42734,7 +42734,7 @@
     {
       "id": 8546,
       "chinese": "请观看演示，试着使用身外身攻击对手吧！",
-      "english": "Please watch the demonstration and try using the \"body outside body\" attack on your opponent!"
+      "english": "Please watch the demonstration and try using the \"Body\" attack on your opponent!"
     },
     {
       "id": 8547,
@@ -43234,7 +43234,7 @@
     {
       "id": 8646,
       "chinese": "身外身对绝技",
-      "english": "Body outside body against ultimate skill"
+      "english": "Body against ultimate skill"
     },
     {
       "id": 8647,
@@ -43989,7 +43989,7 @@
     {
       "id": 8797,
       "chinese": "身外身对绝技",
-      "english": "Body outside body against ultimate skill"
+      "english": "Body against ultimate skill"
     },
     {
       "id": 8798,
@@ -46559,7 +46559,7 @@
     {
       "id": 9311,
       "chinese": "对手倒地后，释放【身外身】<br>配合【普通攻击】，完成双重压制。",
-      "english": "After the opponent falls to the ground, unleash [Body Outside Body] in conjunction with [Normal Attack] to achieve double suppression."
+      "english": "After the opponent falls to the ground, unleash [Body] in conjunction with [Normal Attack] to achieve double suppression."
     },
     {
       "id": 9312,
@@ -86799,7 +86799,7 @@
     {
       "id": 17359,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 17360,
@@ -86929,7 +86929,7 @@
     {
       "id": 17385,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 17386,
@@ -92614,7 +92614,7 @@
     {
       "id": 18522,
       "chinese": "荣山身外身",
-      "english": "Rongshan's Body Outside Body"
+      "english": "Rongshan's Body"
     },
     {
       "id": 18523,
@@ -92654,7 +92654,7 @@
     {
       "id": 18530,
       "chinese": "苑陶身外身",
-      "english": "Yuan Tao's body outside body"
+      "english": "Yuan Tao's Body"
     },
     {
       "id": 18531,
@@ -99369,7 +99369,7 @@
     {
       "id": 19873,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 19874,
@@ -99484,7 +99484,7 @@
     {
       "id": 19896,
       "chinese": "巽字·风绳",
-      "english": "The character 巽 (xùn) and its wind rope"
+      "english": "Xun Sigil · Wind Binding Rope"
     },
     {
       "id": 19897,
@@ -99499,7 +99499,7 @@
     {
       "id": 19899,
       "chinese": "离字·遁地麒麟",
-      "english": "The character \"离\" (li) - the Earth-遁地麒麟 (a mythical creature)"
+      "english": "Li Character · Earth-Digging Qilin"
     },
     {
       "id": 19900,
@@ -100174,7 +100174,7 @@
     {
       "id": 20034,
       "chinese": "巽字·风绳",
-      "english": "The character 巽 (xùn) and its wind rope"
+      "english": "Xun Sigil · Wind Binding Rope"
     },
     {
       "id": 20035,
@@ -100579,7 +100579,7 @@
     {
       "id": 20115,
       "chinese": "离字·遁地麒麟",
-      "english": "The character \"离\" (li) - the Earth-遁地麒麟 (a mythical creature)"
+      "english": "Li Character · Earth-Digging Qilin"
     },
     {
       "id": 20116,
@@ -106334,7 +106334,7 @@
     {
       "id": 21266,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 21267,
@@ -106499,7 +106499,7 @@
     {
       "id": 21299,
       "chinese": "收藏",
-      "english": "collect"
+      "english": "Collect"
     },
     {
       "id": 21300,
@@ -107019,7 +107019,7 @@
     {
       "id": 21403,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 21404,
@@ -108249,7 +108249,7 @@
     {
       "id": 21649,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 21650,
@@ -109264,7 +109264,7 @@
     {
       "id": 21852,
       "chinese": "退出游戏",
-      "english": "Exit game"
+      "english": "Exit"
     },
     {
       "id": 21853,
@@ -110194,7 +110194,7 @@
     {
       "id": 22038,
       "chinese": "身外身详情",
-      "english": "Body outside body details"
+      "english": "Body details"
     },
     {
       "id": 22039,
@@ -110524,7 +110524,7 @@
     {
       "id": 22104,
       "chinese": "头像",
-      "english": "avatar"
+      "english": "Avatar"
     },
     {
       "id": 22105,
@@ -111304,12 +111304,12 @@
     {
       "id": 22260,
       "chinese": "切磋",
-      "english": "exchange"
+      "english": "Exchange"
     },
     {
       "id": 22261,
       "chinese": "冒险",
-      "english": "adventure"
+      "english": "Adventure"
     },
     {
       "id": 22262,
@@ -112824,7 +112824,7 @@
     {
       "id": 22564,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 22565,
@@ -125374,7 +125374,7 @@
     {
       "id": 25074,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 25075,
@@ -125824,7 +125824,7 @@
     {
       "id": 25164,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 25165,
@@ -126079,7 +126079,7 @@
     {
       "id": 25215,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 25216,
@@ -129124,7 +129124,7 @@
     {
       "id": 25824,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 25825,
@@ -130114,7 +130114,7 @@
     {
       "id": 26022,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 26023,
@@ -130879,7 +130879,7 @@
     {
       "id": 26175,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 26176,
@@ -131514,7 +131514,7 @@
     {
       "id": 26302,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 26303,
@@ -131769,7 +131769,7 @@
     {
       "id": 26353,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 26354,
@@ -131884,7 +131884,7 @@
     {
       "id": 26376,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 26377,
@@ -139519,7 +139519,7 @@
     {
       "id": 27903,
       "chinese": "继续游戏",
-      "english": "Continue the game"
+      "english": "Continue"
     },
     {
       "id": 27904,
@@ -141314,7 +141314,7 @@
     {
       "id": 28262,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 28263,
@@ -142054,7 +142054,7 @@
     {
       "id": 28410,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 28411,
@@ -144129,7 +144129,7 @@
     {
       "id": 28825,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 28826,
@@ -144189,7 +144189,7 @@
     {
       "id": 28837,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 28838,
@@ -144709,7 +144709,7 @@
     {
       "id": 28941,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 28942,
@@ -144919,7 +144919,7 @@
     {
       "id": 28983,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 28984,
@@ -146264,7 +146264,7 @@
     {
       "id": 29252,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 29253,
@@ -146524,7 +146524,7 @@
     {
       "id": 29304,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 29305,
@@ -147944,7 +147944,7 @@
     {
       "id": 29588,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 29589,
@@ -148849,7 +148849,7 @@
     {
       "id": 29769,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 29770,
@@ -148994,7 +148994,7 @@
     {
       "id": 29798,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 29799,
@@ -149089,7 +149089,7 @@
     {
       "id": 29817,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 29818,
@@ -152124,7 +152124,7 @@
     {
       "id": 30424,
       "chinese": "仓库",
-      "english": "storehouse"
+      "english": "Storehouse"
     },
     {
       "id": 30425,
@@ -153394,7 +153394,7 @@
     {
       "id": 30678,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 30679,
@@ -153469,7 +153469,7 @@
     {
       "id": 30693,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 30694,
@@ -153504,7 +153504,7 @@
     {
       "id": 30700,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 30701,
@@ -153949,7 +153949,7 @@
     {
       "id": 30789,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 30790,
@@ -154224,7 +154224,7 @@
     {
       "id": 30844,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 30845,
@@ -154974,7 +154974,7 @@
     {
       "id": 30994,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 30995,
@@ -155114,7 +155114,7 @@
     {
       "id": 31022,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 31023,
@@ -155754,7 +155754,7 @@
     {
       "id": 31150,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 31151,
@@ -156014,7 +156014,7 @@
     {
       "id": 31202,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 31203,
@@ -156664,7 +156664,7 @@
     {
       "id": 31332,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 31333,
@@ -160284,7 +160284,7 @@
     {
       "id": 32056,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 32057,
@@ -160454,7 +160454,7 @@
     {
       "id": 32090,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 32091,
@@ -160469,7 +160469,7 @@
     {
       "id": 32093,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 32094,
@@ -160484,7 +160484,7 @@
     {
       "id": 32096,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 32097,
@@ -161244,7 +161244,7 @@
     {
       "id": 32248,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 32249,
@@ -161354,7 +161354,7 @@
     {
       "id": 32270,
       "chinese": "离字·遁地麒麟",
-      "english": "The character \"离\" (li) - the Earth-遁地麒麟 (a mythical creature)"
+      "english": "Li Character · Earth-Digging Qilin"
     },
     {
       "id": 32271,
@@ -161369,7 +161369,7 @@
     {
       "id": 32273,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 32274,
@@ -161384,7 +161384,7 @@
     {
       "id": 32276,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 32277,
@@ -161574,7 +161574,7 @@
     {
       "id": 32314,
       "chinese": "离字·遁地麒麟",
-      "english": "The character \"离\" (li) - the Earth-遁地麒麟 (a mythical creature)"
+      "english": "Li Character · Earth-Digging Qilin"
     },
     {
       "id": 32315,
@@ -161909,7 +161909,7 @@
     {
       "id": 32381,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 32382,
@@ -163999,7 +163999,7 @@
     {
       "id": 32799,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 32800,
@@ -164139,7 +164139,7 @@
     {
       "id": 32827,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 32828,
@@ -166064,7 +166064,7 @@
     {
       "id": 33212,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 33213,
@@ -166219,7 +166219,7 @@
     {
       "id": 33243,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 33244,
@@ -166234,7 +166234,7 @@
     {
       "id": 33246,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 33247,
@@ -166689,7 +166689,7 @@
     {
       "id": 33337,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 33338,
@@ -166854,7 +166854,7 @@
     {
       "id": 33370,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 33371,
@@ -167549,7 +167549,7 @@
     {
       "id": 33509,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 33510,
@@ -168474,7 +168474,7 @@
     {
       "id": 33694,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 33695,
@@ -169429,7 +169429,7 @@
     {
       "id": 33885,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 33886,
@@ -169594,7 +169594,7 @@
     {
       "id": 33918,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 33919,
@@ -169799,7 +169799,7 @@
     {
       "id": 33959,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 33960,
@@ -171559,7 +171559,7 @@
     {
       "id": 34311,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 34312,
@@ -171614,7 +171614,7 @@
     {
       "id": 34322,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 34323,
@@ -171804,7 +171804,7 @@
     {
       "id": 34360,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 34361,
@@ -172139,7 +172139,7 @@
     {
       "id": 34427,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 34428,
@@ -175729,7 +175729,7 @@
     {
       "id": 35145,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 35146,
@@ -176484,7 +176484,7 @@
     {
       "id": 35296,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 35297,
@@ -176644,7 +176644,7 @@
     {
       "id": 35328,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 35329,
@@ -176769,7 +176769,7 @@
     {
       "id": 35353,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 35354,
@@ -176954,7 +176954,7 @@
     {
       "id": 35390,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 35391,
@@ -177949,7 +177949,7 @@
     {
       "id": 35589,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 35590,
@@ -178054,7 +178054,7 @@
     {
       "id": 35610,
       "chinese": "巽字·风绳",
-      "english": "The character 巽 (xùn) and its wind rope"
+      "english": "Xun Sigil · Wind Binding Rope"
     },
     {
       "id": 35611,
@@ -178204,7 +178204,7 @@
     {
       "id": 35640,
       "chinese": "巽字·风绳",
-      "english": "The character 巽 (xùn) and its wind rope"
+      "english": "Xun Sigil · Wind Binding Rope"
     },
     {
       "id": 35641,
@@ -178724,7 +178724,7 @@
     {
       "id": 35744,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 35745,
@@ -179799,7 +179799,7 @@
     {
       "id": 35959,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 35960,
@@ -180619,7 +180619,7 @@
     {
       "id": 36123,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 36124,
@@ -180639,7 +180639,7 @@
     {
       "id": 36127,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 36128,
@@ -180654,7 +180654,7 @@
     {
       "id": 36130,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 36131,
@@ -180929,7 +180929,7 @@
     {
       "id": 36185,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 36186,
@@ -181769,7 +181769,7 @@
     {
       "id": 36353,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 36354,
@@ -181839,7 +181839,7 @@
     {
       "id": 36367,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 36368,
@@ -182049,7 +182049,7 @@
     {
       "id": 36409,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 36410,
@@ -182149,7 +182149,7 @@
     {
       "id": 36429,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 36430,
@@ -183594,7 +183594,7 @@
     {
       "id": 36718,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 36719,
@@ -183624,7 +183624,7 @@
     {
       "id": 36724,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 36725,
@@ -183879,7 +183879,7 @@
     {
       "id": 36775,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 36776,
@@ -184814,7 +184814,7 @@
     {
       "id": 36962,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 36963,
@@ -185599,7 +185599,7 @@
     {
       "id": 37119,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 37120,
@@ -185869,7 +185869,7 @@
     {
       "id": 37173,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 37174,
@@ -185944,7 +185944,7 @@
     {
       "id": 37188,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 37189,
@@ -187799,7 +187799,7 @@
     {
       "id": 37559,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 37560,
@@ -188044,7 +188044,7 @@
     {
       "id": 37608,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 37609,
@@ -191084,7 +191084,7 @@
     {
       "id": 38216,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 38217,
@@ -192539,7 +192539,7 @@
     {
       "id": 38507,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 38508,
@@ -193124,7 +193124,7 @@
     {
       "id": 38624,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 38625,
@@ -194839,7 +194839,7 @@
     {
       "id": 38967,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 38968,
@@ -194899,7 +194899,7 @@
     {
       "id": 38979,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 38980,
@@ -195009,7 +195009,7 @@
     {
       "id": 39001,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 39002,
@@ -195124,7 +195124,7 @@
     {
       "id": 39024,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 39025,
@@ -196749,7 +196749,7 @@
     {
       "id": 39349,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 39350,
@@ -196934,7 +196934,7 @@
     {
       "id": 39386,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 39387,
@@ -197099,7 +197099,7 @@
     {
       "id": 39419,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 39420,
@@ -198254,7 +198254,7 @@
     {
       "id": 39650,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 39651,
@@ -199224,7 +199224,7 @@
     {
       "id": 39844,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 39845,
@@ -199289,7 +199289,7 @@
     {
       "id": 39857,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 39858,
@@ -205709,7 +205709,7 @@
     {
       "id": 41141,
       "chinese": "异人命稿",
-      "english": "Extraordinary Manuscript"
+      "english": "Outcast's Fate"
     },
     {
       "id": 41142,
@@ -206254,7 +206254,7 @@
     {
       "id": 41250,
       "chinese": "身外身",
-      "english": "Body outside body"
+      "english": "Body"
     },
     {
       "id": 41251,
