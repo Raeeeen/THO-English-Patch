@@ -22,7 +22,7 @@ Unofficial English translation patch and patching utility for **The Hidden Ones*
 
 ## Installation & Usage
 
-1. **Download & Extract:** Download the archive from the [v1.0.10 Release Page](https://github.com/Raeeeen/THO-English-Patch/releases/tag/1.0.10) and unpack the full package to your Windows PC where the game is installed.
+1. **Download & Extract:** Download the archive from the [v1.0.12 Release Page](https://github.com/Raeeeen/THO-English-Patch/releases/tag/1.0.12)) and unpack the full package to your Windows PC where the game is installed.
 2. **Exit Game:** Ensure *The Hidden Ones* is completely closed before patching.
 3. **Launch Patcher:** Run `TheHiddenOnesEnglishTranslator.exe`.
 4. **Verify Paths:**
