@@ -1,6 +1,6 @@
 ﻿# The Hidden Ones — English Patch
 
-**Translator Version:** `1.0.12` | **Author:** Raen
+**Translator Version:** `1.0.13` | **Author:** Raen
 
 Unofficial English translation patch and patching utility for **The Hidden Ones** (Game ID: `2001933`). This repository/release provides the translation JSON mappings and Windows patcher executable only—base game files are not included.
 
@@ -8,7 +8,7 @@ Unofficial English translation patch and patching utility for **The Hidden Ones*
 
 ## Download
 
-* **Latest Release (v1.0.12):** [Download from GitHub Releases](https://github.com/Raeeeen/THO-English-Patch/releases/tag/1.0.12)
+* **Latest Release (v1.0.13):** [Download from GitHub Releases](https://github.com/Raeeeen/THO-English-Patch/releases/tag/1.0.13)
 
 ---
 
@@ -22,7 +22,7 @@ Unofficial English translation patch and patching utility for **The Hidden Ones*
 
 ## Installation & Usage
 
-1. **Download & Extract:** Download the archive from the [v1.0.12 Release Page](https://github.com/Raeeeen/THO-English-Patch/releases/tag/1.0.12)) and unpack the full package to your Windows PC where the game is installed.
+1. **Download & Extract:** Download the archive from the [v1.0.13 Release Page](https://github.com/Raeeeen/THO-English-Patch/releases/tag/1.0.13)) and unpack the full package to your Windows PC where the game is installed.
 2. **Exit Game:** Ensure *The Hidden Ones* is completely closed before patching.
 3. **Launch Patcher:** Run `TheHiddenOnesEnglishTranslator.exe`.
 4. **Verify Paths:**
