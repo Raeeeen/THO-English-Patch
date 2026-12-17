@@ -8,7 +8,7 @@ Unofficial English translation patch and patching utility for **The Hidden Ones*
 
 ## Download
 
-* **Latest Release (v1.0.10):** [Download from GitHub Releases](https://github.com/Raeeeen/THO-English-Patch/releases/tag/1.0.11)
+* **Latest Release (v1.0.11):** [Download from GitHub Releases](https://github.com/Raeeeen/THO-English-Patch/releases/tag/1.0.11)
 
 ---
 
