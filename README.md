@@ -1,6 +1,6 @@
 # The Hidden Ones — English Patch
 
-**Translator Version:** `1.0.10` | **Author:** Raen
+**Translator Version:** `1.0.11` | **Author:** Raen
 
 Unofficial English translation patch and patching utility for **The Hidden Ones** (Game ID: `2001933`). This repository/release provides the translation JSON mappings and Windows patcher executable only—base game files are not included.
 
@@ -8,7 +8,7 @@ Unofficial English translation patch and patching utility for **The Hidden Ones*
 
 ## Download
 
-* **Latest Release (v1.0.10):** [Download from GitHub Releases](https://github.com/Raeeeen/THO-English-Patch/releases/tag/1.0.10)
+* **Latest Release (v1.0.10):** [Download from GitHub Releases](https://github.com/Raeeeen/THO-English-Patch/releases/tag/1.0.11)
 
 ---
 
